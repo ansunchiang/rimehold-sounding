@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13283f">
+  <title>Rimehold Sounding · Polar Flight Unit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="flight">
+    <div id="viewport" aria-label="Flight view"></div>
+    <div id="hud" hidden>
+      <div id="identity"><span class="unit-mark">✳</span><div><b>RIMEHOLD</b><small>POLAR FLIGHT UNIT / FS-4</small></div></div>
+      <div id="heading" aria-label="Magnetic heading">
+        <div class="heading-value"><span>HDG</span> <strong id="heading-number">000</strong>°</div>
+        <div id="compass-strip"></div><span class="compass-index"></span>
+      </div>
+      <div id="objective"></div>
+      <div class="tape speed-tape">
+        <div class="tape-title">IAS <small>KT</small></div>
+        <div class="tape-window"><div id="speed-scale" class="scale"></div><b id="speed-value" class="tape-value">000</b></div>
+        <div id="speed-state" class="tape-foot">GREEN ARC</div>
+      </div>
+      <div class="tape altitude-tape">
+        <div class="tape-title">ALT <small>FT</small></div>
+        <div class="tape-window"><div id="altitude-scale" class="scale"></div><b id="altitude-value" class="tape-value">0000</b></div>
+        <div id="vertical-rate" class="tape-foot">+000 FPM</div>
+      </div>
+      <div id="aim"></div>
+      <div id="guidance"></div>
+      <div id="warning" role="status"></div>
+      <div id="statusbar">
+        <div class="resource"><span>FUEL</span><b id="fuel-value">100%</b><div class="meter"><i id="fuel-meter"></i></div></div>
+        <div class="resource"><span>ICE</span><b id="ice-value">0%</b><div class="meter"><i id="ice-meter"></i></div></div>
+        <div class="resource"><span>FRAME</span><b id="frame-value">100%</b><div class="meter"><i id="frame-meter"></i></div></div>
+        <div class="flight-config"><span id="throttle-value">THR 65%</span><span id="flaps-value">FLAPS 0°</span><span id="gear-value">SKIS UP</span><span id="heat-value">HEAT OFF</span></div>
+        <div id="wind"><span>WIND</span><b id="wind-value">← 8 KT</b></div>
+      </div>
+      <div id="hintbar"><span id="camera-label">CHASE CAMERA</span><span>C camera · F flaps · G skis · H heat · Esc pause</span><span id="mute-label">M audio</span></div>
+      <div id="target-marker" hidden><span>◇</span><b></b></div>
+    </div>
+    <section id="screen" aria-live="polite"></section>
+    <div id="loading"><div class="loader"></div><b>RIMEHOLD STATION</b><span>Preparing the polar plateau</span></div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
